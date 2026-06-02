@@ -1,0 +1,28 @@
+# OS
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# Uploads and local data
+.uploads/
+
+# Node (if any)
+node_modules/
+package-lock.json
+
+# Protect original files (unobfuscated)
+*_v2.html
+*_protected.html
+obfuscate.js
